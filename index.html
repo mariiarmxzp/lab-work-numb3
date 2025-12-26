@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Управление турнирами</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Последние сыгранные турниры</h1>
+    
+    <div class="form-container">
+        <h2>Добавить турнир</h2>
+        <form id="tournamentForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="location">Место проведения</label>
+                    <input type="text" id="location" placeholder="Например: Новокузнецк">
+                </div>
+                <div class="form-group">
+                    <label for="place">Занятое место</label>
+                    <input type="text" id="place" placeholder="Например: 1 место">
+                </div>
+                <div class="form-group">
+                    <label for="date">Период проведения</label>
+                    <input type="date" id="date">
+                </div>
+                <div class="form-group">
+                    <label for="participants">Количество участников</label>
+                    <input type="number" id="participants" min="1" placeholder="Например: 64">
+                </div>
+            </div>
+            <div id="errorMessage" class="error-message"></div>
+            <div id="successMessage" class="success-message"></div>
+            <button type="submit" class="form-submit-button">Добавить турнир</button>
+        </form>
+    </div>
+
+    <div class="section">
+        <h2>Таблица турниров</h2>
+        <table id="tournamentsTable">
+            <thead>
+                <tr>
+                    <th>Место проведения</th>
+                    <th>Занятое место</th>
+                    <th>Период проведения</th>
+                    <th>Количество участников</th>
+                    <th>Действия</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+    <div class="slider" id="slider">
+        <div class="slider_line" id="slider_line">
+            <img src="https://i.pinimg.com/736x/28/a7/b5/28a7b5a7c02cfda4c0514cc3e30f0de4.jpg" alt="картинка">
+            <img src="https://i.pinimg.com/1200x/be/0f/30/be0f308009ab84acc7a35059fc49d4ff.jpg" alt="картинка">
+            <img src="https://i.pinimg.com/1200x/0b/7c/19/0b7c19896abe7017355b0427c8b8401e.jpg" alt="картинка">
+            <img src="https://i.pinimg.com/736x/c6/de/81/c6de81c283326de482ca6fc2cce320ca.jpg" alt="картинка">
+        </div>
+    <button id="next-btn">Далее</button>
+    <button id="prev-btn">Назад</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
